@@ -1,0 +1,8 @@
+# Old app-site routes -> new pages
+/privacy/centra-path   /legal/centra-path-privacy.html   200
+/privacy/ami-nyc       /legal/ami-nyc-privacy.html       200
+/centra-path/terms     /legal/centra-path-terms.html     200
+/ami-nyc/terms         /legal/ami-nyc-terms.html         200
+/support               /#contact  301
+/contact               /#contact  301
+/pilot                 /ami-nyc   301
